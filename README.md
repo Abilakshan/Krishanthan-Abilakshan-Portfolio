@@ -4,7 +4,7 @@ A premium, modern, responsive personal portfolio website built with **plain HTML
 
 ## ✨ Features
 
-- **Hero, About, Education, Skills, Achievement, Certifications, Languages, Contact, Footer** — full section set
+- ** About, Education, Skills, Achievement, Certifications, Languages, Contact, Footer** — full section set
 - **Certifications**: verified certificate card with a "View Certificate" link to the attached PDF
 - **Languages**: animated proficiency bars (Tamil, English, Sinhala)
 - **Modern Premium Glassmorphism** design (Apple / Linear / Vercel inspired)
